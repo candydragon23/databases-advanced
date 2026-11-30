@@ -1,5 +1,13 @@
 do $$
 begin
+	-- Удаление таблицы
+	begin
+		drop sequence if exists seq_facts cascade;
+
+		drop table if exists facts cascade;
+	end;
+
+	-- Создание таблицы
 	begin
 		create sequence seq_facts;
 		
